@@ -131,6 +131,14 @@ a { color: inherit; }
   padding: clamp(5rem, 13vh, 9rem) 0;
 }
 
+.profile-image {
+  display: block;
+  width: clamp(6.5rem, 12vw, 9rem);
+  height: auto;
+  margin: 0 0 clamp(2rem, 5vh, 3.5rem);
+  filter: drop-shadow(0.35rem 0.45rem 0 rgba(24, 33, 29, 0.13));
+}
+
 .eyebrow {
   margin: 0 0 0.7rem;
   color: var(--accent-dark);
